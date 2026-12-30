@@ -1,0 +1,244 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f8f9fa;
+  color: #252525;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 8%;
+  border-bottom: 1px solid #e5e5e5;
+  background: #fff;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #252525;
+  font-size: 19px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.logo-icon {
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  border-radius: 6px;
+  background: #eeecff;
+  color: #635bdb;
+  font-size: 22px;
+}
+
+.github-button {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 10px 15px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  background: #fff;
+  color: #333;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.github-button:hover {
+  background: #f5f5f5;
+}
+
+.main-content {
+  width: min(680px, 100%);
+  margin: 0 auto;
+  padding: 78px 24px 40px;
+}
+
+.intro {
+  margin-bottom: 32px;
+  text-align: center;
+}
+
+.eyebrow {
+  margin-bottom: 14px;
+  color: #635bdb;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.intro h1 {
+  margin: 0;
+  font-size: clamp(30px, 5vw, 43px);
+  line-height: 1.2;
+}
+
+.subtitle {
+  margin-top: 16px;
+  color: #777;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.email-card {
+  padding: 26px;
+  border: 1px solid #e2e2e2;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.email-card label {
+  display: block;
+  margin-bottom: 12px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.email-card textarea {
+  display: block;
+  width: 100%;
+  min-height: 190px;
+  padding: 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  background: #fff;
+  color: #252525;
+  font: inherit;
+  font-size: 14px;
+  line-height: 1.7;
+  resize: vertical;
+}
+
+.email-card textarea::placeholder {
+  color: #999;
+}
+
+.email-card textarea:focus {
+  border-color: #635bdb;
+}
+
+.form-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 18px;
+}
+
+.helper-text {
+  color: #888;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.form-footer button {
+  flex-shrink: 0;
+  padding: 12px 17px;
+  border: none;
+  border-radius: 6px;
+  background: #635bdb;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.form-footer button:hover:not(:disabled) {
+  background: #5148c5;
+}
+
+.form-footer button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.result-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  margin-top: 24px;
+  padding: 20px;
+  border: 1px solid var(--category-color);
+  border-radius: 6px;
+  background: var(--category-background);
+}
+
+.result-icon {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  border-radius: 6px;
+  background: #ffffffb8;
+  font-size: 22px;
+}
+
+.result-label {
+  margin: 2px 0 7px;
+  color: var(--category-color);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.result-card h2 {
+  margin: 0;
+  color: var(--category-color);
+  font-size: 21px;
+}
+
+.result-description {
+  margin: 7px 0 0;
+  color: #555;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.footer-note {
+  margin-top: 28px;
+  color: #888;
+  font-size: 12px;
+  text-align: center;
+}
+
+@media (max-width: 520px) {
+  .header {
+    padding: 16px 5%;
+  }
+
+  .logo {
+    font-size: 16px;
+  }
+
+  .main-content {
+    padding: 55px 18px 30px;
+  }
+
+  .email-card {
+    padding: 18px;
+  }
+
+  .form-footer {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .form-footer button {
+    width: 100%;
+    padding: 14px;
+  }
+}
